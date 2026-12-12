@@ -1,0 +1,32 @@
+{
+  "matches": [
+    "J03WMX",
+    "J03WOH",
+    "J03WOY",
+    "J03WPY",
+    "J03WQQ",
+    "J03WR9"
+  ],
+  "training_windows": 22662,
+  "possession_features": 59,
+  "control_features": 118,
+  "control_models": 2,
+  "control_training_rows": 45324,
+  "control_team_swap": true,
+  "control_shrink": [
+    0.96,
+    0.8,
+    0.82,
+    0.84
+  ],
+  "control_pull": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ramp": 0.3,
+  "count_prior": 2.0,
+  "count_shrink": 0.25,
+  "event_rule": "shot yes when calibrated p >= shot_yes_at, foul yes when p >= foul_yes_at (event_weights.npz, see event_model.py)"
+}

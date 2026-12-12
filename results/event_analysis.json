@@ -1,0 +1,160 @@
+{
+ "moments": 5903,
+ "official_windows": 284,
+ "states": {
+  "all moments": {
+   "n": 5903,
+   "shot_rate": 0.154,
+   "foul_rate": 0.145,
+   "shot_rate_by_match": [
+    0.18,
+    0.28,
+    0.14,
+    0.22,
+    0.1,
+    0.08
+   ]
+  },
+  "ball in the final third": {
+   "n": 1234,
+   "shot_rate": 0.256,
+   "foul_rate": 0.131,
+   "shot_rate_by_match": [
+    0.39,
+    0.27,
+    0.27,
+    0.39,
+    0.18,
+    0.1
+   ]
+  },
+  "ball in the box": {
+   "n": 216,
+   "shot_rate": 0.282,
+   "foul_rate": 0.12,
+   "shot_rate_by_match": [
+    0.51,
+    0.3,
+    0.27,
+    0.44,
+    0.17,
+    0.03
+   ]
+  },
+  "3+ attackers in the box": {
+   "n": 251,
+   "shot_rate": 0.319,
+   "foul_rate": 0.163,
+   "shot_rate_by_match": [
+    0.78,
+    0.31,
+    0.5,
+    0.38,
+    0.12,
+    0.17
+   ]
+  },
+  "4+ attackers in the box": {
+   "n": 124,
+   "shot_rate": 0.419,
+   "foul_rate": 0.121,
+   "shot_rate_by_match": [
+    0.74,
+    0.5,
+    0.6,
+    0.64,
+    0.19,
+    0.21
+   ]
+  },
+  "tackle in the last 2 s": {
+   "n": 482,
+   "shot_rate": 0.174,
+   "foul_rate": 0.195,
+   "shot_rate_by_match": [
+    0.16,
+    0.38,
+    0.2,
+    0.24,
+    0.09,
+    0.04
+   ]
+  },
+  "players braking (speed drop > 1 m/s)": {
+   "n": 72,
+   "shot_rate": 0.194,
+   "foul_rate": 0.236,
+   "shot_rate_by_match": [
+    0.29,
+    0.27,
+    0.12,
+    0.17,
+    0.12,
+    0.2
+   ]
+  },
+  "3+ opponents within 5 m of the ball": {
+   "n": 78,
+   "shot_rate": 0.308,
+   "foul_rate": 0.154,
+   "shot_rate_by_match": [
+    0.32,
+    0.25,
+    0.75,
+    0.5,
+    0.21,
+    0.12
+   ]
+  }
+ },
+ "nested_selective_yes": {
+  "shot": {
+   "thresholds_chosen": [
+    0.7,
+    "never",
+    0.55,
+    "never",
+    "never",
+    "never"
+   ],
+   "official_gain_vs_no": 0,
+   "yes_calls": 0,
+   "yes_right": 0,
+   "all_moments_gain_vs_no": -4,
+   "heldout_auc_official": 0.581,
+   "heldout_auc_within_match_mean": 0.56,
+   "max_heldout_probability": 0.64,
+   "points_always_no": 672,
+   "points_max_possible": 852
+  },
+  "foul": {
+   "thresholds_chosen": [
+    "never",
+    "never",
+    "never",
+    "never",
+    "never",
+    "never"
+   ],
+   "official_gain_vs_no": 0,
+   "yes_calls": 0,
+   "yes_right": 0,
+   "all_moments_gain_vs_no": 0,
+   "heldout_auc_official": 0.463,
+   "heldout_auc_within_match_mean": 0.529,
+   "max_heldout_probability": 0.5,
+   "points_always_no": 696,
+   "points_max_possible": 852
+  }
+ },
+ "timing": {
+  "fouls": 136,
+  "foul_to_ball_dead_s_percentiles_10_50_90": [
+   0.01,
+   0.55,
+   2.93
+  ],
+  "share_fouls_logged_while_ball_in_play": 0.64,
+  "shot_kick_minus_logged_time_s_median": 0.04
+ }
+}

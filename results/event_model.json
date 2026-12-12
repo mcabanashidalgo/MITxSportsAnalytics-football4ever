@@ -1,0 +1,722 @@
+{
+ "features": [
+  "ball_x_att",
+  "ball_y_abs",
+  "ball_dist_goal",
+  "goal_angle",
+  "ball_speed",
+  "ball_vx_att",
+  "ball_in_box",
+  "att_in_box",
+  "def_in_box",
+  "att_final_third",
+  "def_goal_side",
+  "opp_nearest",
+  "opp_5m",
+  "own_10m",
+  "space_final_third",
+  "space_box",
+  "def_line_x_att",
+  "att_spread",
+  "carrier_vx_att",
+  "front_runner_vx_att",
+  "spell_s",
+  "poss_spell_s",
+  "since_corner",
+  "since_shot",
+  "tackle_2s",
+  "braking",
+  "mean_speed"
+ ],
+ "C": 0.1,
+ "rows": 19507,
+ "targets": {
+  "shot_any_15": {
+   "rate": 0.0854,
+   "auc_pooled": 0.726,
+   "auc_within_match_mean": 0.727,
+   "brier_skill_pct": 5.9,
+   "max_probability": 0.789,
+   "calibration_fifths_pred_obs": [
+    [
+     0.02,
+     0.025
+    ],
+    [
+     0.038,
+     0.041
+    ],
+    [
+     0.06,
+     0.059
+    ],
+    [
+     0.097,
+     0.093
+    ],
+    [
+     0.215,
+     0.208
+    ]
+   ]
+  },
+  "foul_any_15": {
+   "rate": 0.0842,
+   "auc_pooled": 0.576,
+   "auc_within_match_mean": 0.583,
+   "brier_skill_pct": 0.3,
+   "max_probability": 0.323,
+   "calibration_fifths_pred_obs": [
+    [
+     0.042,
+     0.058
+    ],
+    [
+     0.062,
+     0.068
+    ],
+    [
+     0.08,
+     0.085
+    ],
+    [
+     0.1,
+     0.094
+    ],
+    [
+     0.141,
+     0.115
+    ]
+   ]
+  },
+  "shot_team_15": {
+   "rate": 0.0672,
+   "auc_pooled": 0.787,
+   "auc_within_match_mean": 0.792,
+   "brier_skill_pct": 8.5,
+   "max_probability": 0.82,
+   "calibration_fifths_pred_obs": [
+    [
+     0.009,
+     0.012
+    ],
+    [
+     0.02,
+     0.019
+    ],
+    [
+     0.035,
+     0.039
+    ],
+    [
+     0.069,
+     0.065
+    ],
+    [
+     0.205,
+     0.201
+    ]
+   ],
+   "team_tech_2_auc": 0.78,
+   "calibrated": {
+    "max_probability": 0.313,
+    "max_probability_official": 0.313,
+    "top_raw_above_0_5_came_true": 0.213
+   },
+   "coefficients": {
+    "ball_x_att": 0.072,
+    "ball_y_abs": -0.192,
+    "ball_dist_goal": -1.189,
+    "goal_angle": -0.118,
+    "ball_speed": -0.025,
+    "ball_vx_att": 0.038,
+    "ball_in_box": -0.104,
+    "att_in_box": 0.101,
+    "def_in_box": 0.204,
+    "att_final_third": 0.133,
+    "def_goal_side": 0.107,
+    "opp_nearest": 0.013,
+    "opp_5m": -0.022,
+    "own_10m": 0.167,
+    "space_final_third": 0.139,
+    "space_box": -0.019,
+    "def_line_x_att": -0.615,
+    "att_spread": 0.107,
+    "carrier_vx_att": 0.088,
+    "front_runner_vx_att": 0.038,
+    "spell_s": 0.056,
+    "poss_spell_s": -0.069,
+    "since_corner": -0.029,
+    "since_shot": 0.229,
+    "tackle_2s": 0.01,
+    "braking": -0.065,
+    "mean_speed": 0.366
+   }
+  },
+  "foul_def_15": {
+   "rate": 0.0481,
+   "auc_pooled": 0.563,
+   "auc_within_match_mean": 0.568,
+   "brier_skill_pct": 0.0,
+   "max_probability": 0.239,
+   "calibration_fifths_pred_obs": [
+    [
+     0.02,
+     0.037
+    ],
+    [
+     0.035,
+     0.047
+    ],
+    [
+     0.045,
+     0.039
+    ],
+    [
+     0.058,
+     0.047
+    ],
+    [
+     0.086,
+     0.07
+    ]
+   ],
+   "team_tech_2_auc": 0.57
+  },
+  "corner_team_15": {
+   "rate": 0.0231,
+   "auc_pooled": 0.79,
+   "auc_within_match_mean": 0.774,
+   "brier_skill_pct": 2.2,
+   "max_probability": 0.483,
+   "calibration_fifths_pred_obs": [
+    [
+     0.002,
+     0.003
+    ],
+    [
+     0.005,
+     0.005
+    ],
+    [
+     0.009,
+     0.01
+    ],
+    [
+     0.019,
+     0.024
+    ],
+    [
+     0.081,
+     0.073
+    ]
+   ],
+   "team_tech_2_auc": 0.83
+  },
+  "corner_any_15": {
+   "rate": 0.0307,
+   "auc_pooled": 0.674,
+   "auc_within_match_mean": 0.656,
+   "brier_skill_pct": 0.4,
+   "max_probability": 0.459,
+   "calibration_fifths_pred_obs": [
+    [
+     0.008,
+     0.014
+    ],
+    [
+     0.013,
+     0.016
+    ],
+    [
+     0.019,
+     0.021
+    ],
+    [
+     0.031,
+     0.04
+    ],
+    [
+     0.082,
+     0.063
+    ]
+   ]
+  },
+  "shot_any_30": {
+   "rate": 0.1433,
+   "auc_pooled": 0.62,
+   "auc_within_match_mean": 0.625,
+   "brier_skill_pct": 2.6,
+   "max_probability": 0.683,
+   "calibration_fifths_pred_obs": [
+    [
+     0.065,
+     0.083
+    ],
+    [
+     0.099,
+     0.115
+    ],
+    [
+     0.128,
+     0.132
+    ],
+    [
+     0.165,
+     0.145
+    ],
+    [
+     0.264,
+     0.242
+    ]
+   ],
+   "official_windows": {
+    "n": 284,
+    "rate": 0.158,
+    "auc": 0.617,
+    "brier_skill_pct": 3.8,
+    "max_probability": 0.483,
+    "yes_calls": 0,
+    "points_model": 672,
+    "points_always_no": 672,
+    "points_max": 852
+   },
+   "calibrated": {
+    "max_probability": 0.365,
+    "max_probability_official": 0.365,
+    "top_raw_above_0_5_came_true": 0.191
+   },
+   "coefficients": {
+    "ball_x_att": -0.571,
+    "ball_y_abs": -0.028,
+    "ball_dist_goal": -0.79,
+    "goal_angle": -0.055,
+    "ball_speed": -0.004,
+    "ball_vx_att": -0.005,
+    "ball_in_box": -0.042,
+    "att_in_box": 0.154,
+    "def_in_box": 0.101,
+    "att_final_third": 0.054,
+    "def_goal_side": -0.029,
+    "opp_nearest": -0.186,
+    "opp_5m": -0.011,
+    "own_10m": 0.069,
+    "space_final_third": 0.282,
+    "space_box": -0.112,
+    "def_line_x_att": -0.263,
+    "att_spread": -0.06,
+    "carrier_vx_att": 0.038,
+    "front_runner_vx_att": -0.029,
+    "spell_s": 0.048,
+    "poss_spell_s": -0.038,
+    "since_corner": -0.016,
+    "since_shot": 0.101,
+    "tackle_2s": -0.007,
+    "braking": 0.023,
+    "mean_speed": 0.207
+   }
+  },
+  "foul_any_30": {
+   "rate": 0.1545,
+   "auc_pooled": 0.54,
+   "auc_within_match_mean": 0.553,
+   "brier_skill_pct": -0.1,
+   "max_probability": 0.53,
+   "calibration_fifths_pred_obs": [
+    [
+     0.093,
+     0.146
+    ],
+    [
+     0.125,
+     0.134
+    ],
+    [
+     0.15,
+     0.135
+    ],
+    [
+     0.179,
+     0.166
+    ],
+    [
+     0.234,
+     0.193
+    ]
+   ],
+   "official_windows": {
+    "n": 284,
+    "rate": 0.137,
+    "auc": 0.444,
+    "brier_skill_pct": -3.5,
+    "max_probability": 0.339,
+    "yes_calls": 0,
+    "points_model": 696,
+    "points_always_no": 696,
+    "points_max": 852
+   },
+   "calibrated": {
+    "max_probability": 0.355,
+    "max_probability_official": 0.294,
+    "top_raw_above_0_5_came_true": 0.0
+   },
+   "coefficients": {
+    "ball_x_att": -0.156,
+    "ball_y_abs": 0.054,
+    "ball_dist_goal": 0.221,
+    "goal_angle": -0.008,
+    "ball_speed": -0.07,
+    "ball_vx_att": 0.033,
+    "ball_in_box": -0.043,
+    "att_in_box": 0.031,
+    "def_in_box": -0.192,
+    "att_final_third": 0.046,
+    "def_goal_side": -0.208,
+    "opp_nearest": -0.173,
+    "opp_5m": 0.074,
+    "own_10m": -0.004,
+    "space_final_third": -0.099,
+    "space_box": 0.07,
+    "def_line_x_att": 0.339,
+    "att_spread": -0.104,
+    "carrier_vx_att": 0.005,
+    "front_runner_vx_att": -0.125,
+    "spell_s": -0.026,
+    "poss_spell_s": 0.132,
+    "since_corner": 0.08,
+    "since_shot": 0.043,
+    "tackle_2s": 0.089,
+    "braking": 0.009,
+    "mean_speed": 0.037
+   }
+  },
+  "shot_team_30": {
+   "rate": 0.1022,
+   "auc_pooled": 0.672,
+   "auc_within_match_mean": 0.683,
+   "brier_skill_pct": 4.6,
+   "max_probability": 0.727,
+   "calibration_fifths_pred_obs": [
+    [
+     0.035,
+     0.053
+    ],
+    [
+     0.056,
+     0.062
+    ],
+    [
+     0.078,
+     0.073
+    ],
+    [
+     0.114,
+     0.106
+    ],
+    [
+     0.232,
+     0.217
+    ]
+   ],
+   "team_tech_2_auc": 0.67
+  },
+  "foul_def_30": {
+   "rate": 0.0845,
+   "auc_pooled": 0.521,
+   "auc_within_match_mean": 0.527,
+   "brier_skill_pct": -0.5,
+   "max_probability": 0.281,
+   "calibration_fifths_pred_obs": [
+    [
+     0.047,
+     0.091
+    ],
+    [
+     0.068,
+     0.077
+    ],
+    [
+     0.082,
+     0.071
+    ],
+    [
+     0.098,
+     0.079
+    ],
+    [
+     0.134,
+     0.105
+    ]
+   ]
+  },
+  "corner_team_30": {
+   "rate": 0.0365,
+   "auc_pooled": 0.636,
+   "auc_within_match_mean": 0.634,
+   "brier_skill_pct": 0.6,
+   "max_probability": 0.449,
+   "calibration_fifths_pred_obs": [
+    [
+     0.011,
+     0.024
+    ],
+    [
+     0.018,
+     0.024
+    ],
+    [
+     0.025,
+     0.025
+    ],
+    [
+     0.038,
+     0.034
+    ],
+    [
+     0.094,
+     0.076
+    ]
+   ],
+   "calibrated": {
+    "max_probability": 0.333,
+    "max_probability_official": 0.136,
+    "top_raw_above_0_5_came_true": null
+   },
+   "coefficients": {
+    "ball_x_att": 0.175,
+    "ball_y_abs": -0.105,
+    "ball_dist_goal": -0.245,
+    "goal_angle": 0.005,
+    "ball_speed": -0.082,
+    "ball_vx_att": 0.019,
+    "ball_in_box": -0.095,
+    "att_in_box": 0.148,
+    "def_in_box": 0.218,
+    "att_final_third": -0.139,
+    "def_goal_side": 0.039,
+    "opp_nearest": -0.108,
+    "opp_5m": -0.098,
+    "own_10m": 0.032,
+    "space_final_third": 0.259,
+    "space_box": -0.091,
+    "def_line_x_att": -0.079,
+    "att_spread": 0.003,
+    "carrier_vx_att": 0.293,
+    "front_runner_vx_att": 0.016,
+    "spell_s": 0.034,
+    "poss_spell_s": -0.074,
+    "since_corner": 0.011,
+    "since_shot": 0.046,
+    "tackle_2s": -0.182,
+    "braking": -0.002,
+    "mean_speed": 0.07
+   }
+  },
+  "corner_any_30": {
+   "rate": 0.0524,
+   "auc_pooled": 0.563,
+   "auc_within_match_mean": 0.558,
+   "brier_skill_pct": -0.6,
+   "max_probability": 0.672,
+   "calibration_fifths_pred_obs": [
+    [
+     0.023,
+     0.046
+    ],
+    [
+     0.033,
+     0.037
+    ],
+    [
+     0.043,
+     0.047
+    ],
+    [
+     0.058,
+     0.058
+    ],
+    [
+     0.107,
+     0.074
+    ]
+   ]
+  },
+  "shot_any_40": {
+   "rate": 0.1811,
+   "auc_pooled": 0.593,
+   "auc_within_match_mean": 0.598,
+   "brier_skill_pct": 1.9,
+   "max_probability": 0.709,
+   "calibration_fifths_pred_obs": [
+    [
+     0.099,
+     0.125
+    ],
+    [
+     0.135,
+     0.152
+    ],
+    [
+     0.166,
+     0.175
+    ],
+    [
+     0.204,
+     0.181
+    ],
+    [
+     0.303,
+     0.273
+    ]
+   ]
+  },
+  "foul_any_40": {
+   "rate": 0.1946,
+   "auc_pooled": 0.514,
+   "auc_within_match_mean": 0.532,
+   "brier_skill_pct": -0.4,
+   "max_probability": 0.578,
+   "calibration_fifths_pred_obs": [
+    [
+     0.129,
+     0.203
+    ],
+    [
+     0.167,
+     0.183
+    ],
+    [
+     0.193,
+     0.171
+    ],
+    [
+     0.221,
+     0.191
+    ],
+    [
+     0.274,
+     0.225
+    ]
+   ]
+  },
+  "shot_team_40": {
+   "rate": 0.1236,
+   "auc_pooled": 0.646,
+   "auc_within_match_mean": 0.658,
+   "brier_skill_pct": 3.7,
+   "max_probability": 0.656,
+   "calibration_fifths_pred_obs": [
+    [
+     0.05,
+     0.075
+    ],
+    [
+     0.076,
+     0.084
+    ],
+    [
+     0.1,
+     0.094
+    ],
+    [
+     0.137,
+     0.127
+    ],
+    [
+     0.258,
+     0.239
+    ]
+   ],
+   "team_tech_2_auc": 0.63
+  },
+  "foul_def_40": {
+   "rate": 0.1067,
+   "auc_pooled": 0.501,
+   "auc_within_match_mean": 0.516,
+   "brier_skill_pct": -0.8,
+   "max_probability": 0.299,
+   "calibration_fifths_pred_obs": [
+    [
+     0.065,
+     0.12
+    ],
+    [
+     0.091,
+     0.1
+    ],
+    [
+     0.107,
+     0.092
+    ],
+    [
+     0.124,
+     0.105
+    ],
+    [
+     0.156,
+     0.117
+    ]
+   ],
+   "team_tech_2_auc": 0.51
+  },
+  "corner_team_40": {
+   "rate": 0.045,
+   "auc_pooled": 0.57,
+   "auc_within_match_mean": 0.571,
+   "brier_skill_pct": -0.3,
+   "max_probability": 0.4,
+   "calibration_fifths_pred_obs": [
+    [
+     0.016,
+     0.041
+    ],
+    [
+     0.026,
+     0.034
+    ],
+    [
+     0.035,
+     0.036
+    ],
+    [
+     0.05,
+     0.04
+    ],
+    [
+     0.101,
+     0.074
+    ]
+   ],
+   "team_tech_2_auc": 0.65
+  },
+  "corner_any_40": {
+   "rate": 0.0666,
+   "auc_pooled": 0.493,
+   "auc_within_match_mean": 0.495,
+   "brier_skill_pct": -1.4,
+   "max_probability": 0.433,
+   "calibration_fifths_pred_obs": [
+    [
+     0.035,
+     0.075
+    ],
+    [
+     0.048,
+     0.06
+    ],
+    [
+     0.059,
+     0.06
+    ],
+    [
+     0.074,
+     0.07
+    ],
+    [
+     0.119,
+     0.067
+    ]
+   ]
+  }
+ }
+}

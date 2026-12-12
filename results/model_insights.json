@@ -1,0 +1,136 @@
+{
+  "possession_auc_by_horizon_s": {
+    "1": 0.888,
+    "2": 0.888,
+    "3": 0.878,
+    "4": 0.854,
+    "6": 0.817,
+    "8": 0.757,
+    "10": 0.714,
+    "13": 0.626,
+    "16": 0.571,
+    "20": 0.542,
+    "25": 0.521,
+    "30": 0.5,
+    "35": 0.494,
+    "40": 0.484
+  },
+  "possession_calibration_quintiles": {
+    "5": [
+      {
+        "predicted": 0.568,
+        "observed": 0.516,
+        "n": 368
+      },
+      {
+        "predicted": 0.799,
+        "observed": 0.823,
+        "n": 368
+      },
+      {
+        "predicted": 0.893,
+        "observed": 0.913,
+        "n": 367
+      },
+      {
+        "predicted": 0.933,
+        "observed": 0.978,
+        "n": 368
+      },
+      {
+        "predicted": 0.963,
+        "observed": 0.992,
+        "n": 368
+      }
+    ],
+    "10": [
+      {
+        "predicted": 0.456,
+        "observed": 0.459,
+        "n": 368
+      },
+      {
+        "predicted": 0.662,
+        "observed": 0.712,
+        "n": 368
+      },
+      {
+        "predicted": 0.761,
+        "observed": 0.847,
+        "n": 367
+      },
+      {
+        "predicted": 0.827,
+        "observed": 0.837,
+        "n": 368
+      },
+      {
+        "predicted": 0.898,
+        "observed": 0.872,
+        "n": 368
+      }
+    ],
+    "20": [
+      {
+        "predicted": 0.411,
+        "observed": 0.552,
+        "n": 368
+      },
+      {
+        "predicted": 0.56,
+        "observed": 0.682,
+        "n": 368
+      },
+      {
+        "predicted": 0.634,
+        "observed": 0.711,
+        "n": 367
+      },
+      {
+        "predicted": 0.7,
+        "observed": 0.652,
+        "n": 368
+      },
+      {
+        "predicted": 0.797,
+        "observed": 0.663,
+        "n": 368
+      }
+    ]
+  },
+  "permutation_importance": {
+    "possession_logloss_increase": {
+      "Control now and its trend": 0.0032,
+      "Players carried 1\u20134 s forward": -0.0001,
+      "Possession state and history": -0.0046,
+      "Ball position and speed": 0.023,
+      "Pressure around the ball": 0.0308,
+      "Team shape and movement": 0.0144,
+      "Effort (load)": 0.0004,
+      "Events and set pieces": 0.0013,
+      "Clock and ball-in-play": -0.0003
+    },
+    "control_mae_increase_points": {
+      "Control now and its trend": 4.637,
+      "Players carried 1\u20134 s forward": 0.402,
+      "Possession state and history": -0.025,
+      "Ball position and speed": 0.013,
+      "Pressure around the ball": 0.065,
+      "Team shape and movement": 0.246,
+      "Effort (load)": 0.11,
+      "Events and set pieces": 0.008,
+      "Clock and ball-in-play": -0.016
+    }
+  },
+  "group_sizes": {
+    "Control now and its trend": 20,
+    "Players carried 1\u20134 s forward": 9,
+    "Possession state and history": 14,
+    "Ball position and speed": 12,
+    "Pressure around the ball": 15,
+    "Team shape and movement": 22,
+    "Effort (load)": 10,
+    "Events and set pieces": 19,
+    "Clock and ball-in-play": 6
+  }
+}

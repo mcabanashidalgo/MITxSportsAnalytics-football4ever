@@ -1,0 +1,59 @@
+firstHalf   active                   (70708,)       OK  identical
+firstHalf   away                     (70708, 11, 2) OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   away_acceleration        (70708, 11)    OK  max abs diff 1.1e-13 (relative 3.1e-16)
+firstHalf   away_effort40            (70708, 11)    OK  max abs diff 3.9e-05 (relative 1.5e-07)
+firstHalf   away_effort_coverage40   (70708, 11)    OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   away_ids                 (11,)          OK  identical
+firstHalf   away_speed               (70708, 11)    OK  max abs diff 3.6e-15 (relative 2.3e-16)
+firstHalf   ball                     (70708, 2)     OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   control                  (70708, 2)     OK  max abs diff 1.7e-14 (relative 1.7e-14)
+firstHalf   event_attributes         (841,)         OK  identical
+firstHalf   event_available_time     (841,)         OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   event_id                 (841,)         OK  identical
+firstHalf   event_time               (841,)         OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   event_type               (841,)         OK  identical
+firstHalf   frame                    (70708,)       OK  identical
+firstHalf   framerate                ()             OK  identical
+firstHalf   home                     (70708, 11, 2) OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   home_acceleration        (70708, 11)    OK  max abs diff 8.9e-14 (relative 4.9e-16)
+firstHalf   home_effort40            (70708, 11)    OK  max abs diff 4.2e-05 (relative 1.6e-07)
+firstHalf   home_effort_coverage40   (70708, 11)    OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   home_ids                 (11,)          OK  identical
+firstHalf   home_speed               (70708, 11)    OK  max abs diff 1.8e-15 (relative 1.8e-16)
+firstHalf   pitch_bounds             (4,)           OK  max abs diff 0.0e+00 (relative 0.0e+00)
+firstHalf   possession               (70708,)       OK  identical
+firstHalf   time                     (70708,)       OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  active                   (75259,)       OK  identical
+secondHalf  away                     (75259, 16, 2) OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  away_acceleration        (75259, 16)    OK  max abs diff 8.9e-14 (relative 3.2e-16)
+secondHalf  away_effort40            (75259, 16)    OK  max abs diff 4.9e-05 (relative 2.0e-07)
+secondHalf  away_effort_coverage40   (75259, 16)    OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  away_ids                 (16,)          OK  identical
+secondHalf  away_speed               (75259, 16)    OK  max abs diff 1.8e-15 (relative 1.4e-16)
+secondHalf  ball                     (75259, 2)     OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  control                  (75259, 2)     OK  max abs diff 4.8e-15 (relative 4.8e-15)
+secondHalf  event_attributes         (765,)         OK  identical
+secondHalf  event_available_time     (765,)         OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  event_id                 (765,)         OK  identical
+secondHalf  event_time               (765,)         OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  event_type               (765,)         OK  identical
+secondHalf  frame                    (75259,)       OK  identical
+secondHalf  framerate                ()             OK  identical
+secondHalf  home                     (75259, 16, 2) OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  home_acceleration        (75259, 16)    OK  max abs diff 8.9e-14 (relative 3.4e-16)
+secondHalf  home_effort40            (75259, 16)    OK  max abs diff 3.5e-05 (relative 1.5e-07)
+secondHalf  home_effort_coverage40   (75259, 16)    OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  home_ids                 (16,)          OK  identical
+secondHalf  home_speed               (75259, 16)    OK  max abs diff 1.8e-15 (relative 1.2e-16)
+secondHalf  pitch_bounds             (4,)           OK  max abs diff 0.0e+00 (relative 0.0e+00)
+secondHalf  possession               (75259,)       OK  identical
+secondHalf  time                     (75259,)       OK  max abs diff 0.0e+00 (relative 0.0e+00)
+manifest.json OK identical
+reference task1 firstHalf OK
+reference task1 secondHalf OK
+reference task2 firstHalf OK
+reference task2 secondHalf OK
+reference task3 firstHalf OK
+reference task3 secondHalf OK
+
+ALL CHECKS PASSED

@@ -1,0 +1,173 @@
+{
+ "zip": "submission.zip",
+ "sha256": "397274a25f496ada657faf26629155c2815e2a61b8fa957c9d86370b8c22d3ef",
+ "numpy_here": "2.5.3",
+ "python_here": "3.13.18",
+ "codabench_numpy": "2.2.6",
+ "checks": [
+  {
+   "check": "ZIP layout",
+   "ok": true,
+   "detail": "8 files at top level: ['control_model.py', 'control_weights.npz', 'event_model.py', 'event_weights.npz', 'f4e_lib.py', 'forecast_model.py', 'forecast_weights.npz', 'training.json']"
+  },
+  {
+   "check": "Python syntax",
+   "ok": true,
+   "detail": "parses for Python 3.9+; compiles on python3.11, python3.12, python3.13"
+  },
+  {
+   "check": "NumPy API",
+   "ok": true,
+   "detail": "54 numpy names, all long-standing (none missing, none deprecated); weights load without pickle, npy format ['1.0']"
+  },
+  {
+   "check": "Official ingestion + scoring",
+   "ok": true,
+   "detail": "7 datasets, 4899 predictions, max 25.0 s and 457 MB per match; only numpy imported"
+  },
+  {
+   "check": "No state between calls",
+   "ok": true,
+   "detail": "429/429 predictions identical when called in reversed order (J03WR9, firstHalf)"
+  },
+  {
+   "check": "Robustness to unusual inputs",
+   "ok": true,
+   "detail": "216/216 valid predictions over 12 input variants x 6 cutoffs x 3 tasks"
+  },
+  {
+   "check": "No silent fallback on real windows",
+   "ok": true,
+   "detail": "0 fallbacks in 3962 evaluation windows"
+  }
+ ],
+ "official_runs": {
+  "public": {
+   "ok": true,
+   "seconds": 21.3,
+   "peak_rss_mb": 430,
+   "windows": 937,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.702814123611682,
+    "switch_count_mae": 0.7352941176470589,
+    "control_mae_0_10": 2.9748755972638175,
+    "control_mae_10_20": 5.657875515634634,
+    "control_mae_20_30": 5.928764494187211,
+    "control_mae_30_40": 6.242640847246576,
+    "shot_points": 123,
+    "foul_points": 147
+   },
+   "error": null
+  },
+  "J03WMX": {
+   "ok": true,
+   "seconds": 21.6,
+   "peak_rss_mb": 444,
+   "windows": 937,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.702814123611682,
+    "switch_count_mae": 0.7352941176470589,
+    "control_mae_0_10": 2.974863192669969,
+    "control_mae_10_20": 5.657875281495634,
+    "control_mae_20_30": 5.9286128553450865,
+    "control_mae_30_40": 6.242425666184879,
+    "shot_points": 123,
+    "foul_points": 147
+   },
+   "error": null
+  },
+  "J03WOH": {
+   "ok": true,
+   "seconds": 9.6,
+   "peak_rss_mb": 444,
+   "windows": 333,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.6570329797628465,
+    "switch_count_mae": 1.0612244897959184,
+    "control_mae_0_10": 3.4910183901762806,
+    "control_mae_10_20": 7.5989434600528964,
+    "control_mae_20_30": 7.43219282349203,
+    "control_mae_30_40": 8.296695304678595,
+    "shot_points": 77,
+    "foul_points": 81
+   },
+   "error": null
+  },
+  "J03WOY": {
+   "ok": true,
+   "seconds": 11.5,
+   "peak_rss_mb": 444,
+   "windows": 532,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.6755200108342765,
+    "switch_count_mae": 0.7782258064516129,
+    "control_mae_0_10": 2.8654747299774557,
+    "control_mae_10_20": 5.481472144356854,
+    "control_mae_20_30": 5.5627431622725085,
+    "control_mae_30_40": 5.738512436163809,
+    "shot_points": 84,
+    "foul_points": 88
+   },
+   "error": null
+  },
+  "J03WPY": {
+   "ok": true,
+   "seconds": 15.0,
+   "peak_rss_mb": 457,
+   "windows": 450,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.6632303606607121,
+    "switch_count_mae": 0.685,
+    "control_mae_0_10": 3.4759373655569443,
+    "control_mae_10_20": 6.534212414652063,
+    "control_mae_20_30": 7.532802789606098,
+    "control_mae_30_40": 9.863018921015442,
+    "shot_points": 122,
+    "foul_points": 122
+   },
+   "error": null
+  },
+  "J03WQQ": {
+   "ok": true,
+   "seconds": 25.0,
+   "peak_rss_mb": 457,
+   "windows": 910,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.688510120658232,
+    "switch_count_mae": 0.4929906542056075,
+    "control_mae_0_10": 2.729295839508695,
+    "control_mae_10_20": 5.070906812701691,
+    "control_mae_20_30": 6.03281439657687,
+    "control_mae_30_40": 8.391759380779131,
+    "shot_points": 138,
+    "foul_points": 142
+   },
+   "error": null
+  },
+  "J03WR9": {
+   "ok": true,
+   "seconds": 20.8,
+   "peak_rss_mb": 457,
+   "windows": 800,
+   "imports": "['f4e_lib', 'history']",
+   "scores": {
+    "macro_f1": 0.6033937631318256,
+    "switch_count_mae": 0.4090909090909091,
+    "control_mae_0_10": 2.3732177016548834,
+    "control_mae_10_20": 5.0067515234319915,
+    "control_mae_20_30": 6.10011073316057,
+    "control_mae_30_40": 7.095765949731018,
+    "shot_points": 136,
+    "foul_points": 116
+   },
+   "error": null
+  }
+ },
+ "all_pass": true
+}
